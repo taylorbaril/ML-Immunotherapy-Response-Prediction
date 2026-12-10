@@ -1,0 +1,6 @@
+model,feature_setting,TN,FP,FN,TP
+Linear SVM,All genes,60,60,71,79
+Linear SVM,5,60,60,64,86
+Linear SVM,10,51,69,69,81
+Linear SVM,20,54,66,70,80
+Majority benchmark,-,0,120,0,150
