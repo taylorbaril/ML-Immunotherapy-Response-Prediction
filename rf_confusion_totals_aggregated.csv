@@ -1,0 +1,6 @@
+model,feature_setting,TN,FP,FN,TP
+Random Forest,All genes,54,66,63,87
+Random Forest,5,54,66,71,79
+Random Forest,10,52,68,69,81
+Random Forest,20,50,70,68,82
+Majority benchmark,-,0,120,0,150
